@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ept-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter Distância</title>
+</head>
+<body>
+    <h1>Converter Distância</h1>
+    <button onclick="clicou()">Converter Distância</button>
+
+    <script>
+        function clicou() {
+            
+            let distancia = window.prompt('Digite a distância em metros:');
+            let km = (distancia / 1000);
+            let hm = (distancia / 100);
+            let dam = (distancia / 10);
+            let dm = (distancia * 10);
+            let cm = (distancia * 100);
+            let mm = (distancia * 1000);
+            window.alert(` A distância de ${distancia} metros corresponde a ${km}km, ${hm}hm, ${dam}dam, ${dm}dm, ${cm}cm e ${mm}mm.`);
+        }
+    </script>
+</body>
+</html>
